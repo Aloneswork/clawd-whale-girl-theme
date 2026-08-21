@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs><style>.s0{opacity:1}
+.motion{transform-origin:128px 255px;animation:motion 0.9s ease-in-out infinite}
+@keyframes motion{0%,100%{transform:rotate(0)}25%{transform:rotate(-2deg)}75%{transform:rotate(2deg)}}</style></defs>
+  <g class="motion">
+    <image class="s0" href="wait-0.png" x="0" y="0" width="256" height="256"/>
+  </g>
+</svg>

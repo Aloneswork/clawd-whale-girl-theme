@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs><style>.s1{opacity:1}
+.s0{opacity:0;animation:flash 125.0ms step-end 1;animation-delay:0.0ms}
+@keyframes flash {0%{opacity:1}100%{opacity:0}}
+.motion{transform-origin:128px 255px;animation:motion 0.3s linear infinite}
+@keyframes motion{0%,100%{transform:translateX(0)}30%{transform:translateX(-5px)}60%{transform:translateX(5px)}80%{transform:translateX(-2.5px)}}</style></defs>
+  <g class="motion">
+    <image class="s1" href="error-1.png" x="0" y="0" width="256" height="256"/>
+    <image class="s0" href="error-0.png" x="0" y="0" width="256" height="256"/>
+  </g>
+</svg>

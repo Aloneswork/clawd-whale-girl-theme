@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "whale-girl-notail",
+  "name": "鲸鱼娘·无尾 (Whale Girl No Tail)",
+  "version": "1.5.0",
+  "author": "ported from github.com/vlln/whale-girl (MIT)",
+  "description": "无尾鲸鱼娘桌面宠物皮肤：24 FPS 动画、眼睛跟随与正确漫游朝向。",
+  "viewBox": { "x": 0, "y": 0, "width": 256, "height": 256 },
+  "preview": "preview.png",
+  "roamFlipAssets": true,
+  "rendering": { "svgChannel": "object" },
+  "eyeTracking": {
+    "enabled": true,
+    "states": ["idle"],
+    "eyeRatioX": 0.5,
+    "eyeRatioY": 0.43,
+    "maxOffset": 2.5,
+    "bodyScale": 0,
+    "shadowStretch": 0,
+    "shadowShift": 0,
+    "ids": { "eyes": "eyes-js", "body": "body-js", "shadow": "shadow-js" }
+  },
+  "layout": {
+    "contentBox": { "x": 25, "y": 28, "width": 206, "height": 227 },
+    "marginBox": { "x": 8, "y": 8, "width": 240, "height": 248 },
+    "centerX": 128,
+    "baselineY": 255,
+    "visibleHeightRatio": 0.6,
+    "baselineBottomRatio": 0.05
+  },
+  "states": {
+    "idle": ["idle-follow.svg"],
+    "roam": ["walk-24fps.apng"],
+    "yawning": ["wake.svg"],
+    "dozing": ["sleep-24fps.apng"],
+    "collapsing": ["sleep-24fps.apng"],
+    "sleeping": ["sleep-24fps.apng"],
+    "waking": ["wake.svg"],
+    "thinking": ["working-smash-notail-24fps.apng"],
+    "working": ["working-smash-notail-24fps.apng"],
+    "juggling": ["working-smash-notail-24fps.apng"],
+    "sweeping": ["working-smash-notail-24fps.apng"],
+    "carrying": ["eat-24fps.apng"],
+    "error": ["error.svg"],
+    "attention": ["celebrate-24fps.apng"],
+    "notification": ["joy-24fps.apng"],
+    "dizzy": ["error.svg"]
+  },
+  "sleepSequence": { "mode": "full" },
+  "workingTiers": [
+    { "minSessions": 3, "file": "working-smash-notail-24fps.apng" },
+    { "minSessions": 2, "file": "working-smash-notail-24fps.apng" },
+    { "minSessions": 1, "file": "working-smash-notail-24fps.apng" }
+  ],
+  "jugglingTiers": [
+    { "minSessions": 2, "file": "working-smash-notail-24fps.apng" },
+    { "minSessions": 1, "file": "working-smash-notail-24fps.apng" }
+  ],
+  "idleAnimations": [
+    { "file": "wait.svg", "duration": 6500 },
+    { "file": "think.svg", "duration": 13500 }
+  ],
+  "reactions": {
+    "drag": { "file": "drag.svg" },
+    "clickLeft": { "file": "joy-24fps.apng", "duration": 2500 },
+    "clickRight": { "file": "welcome-24fps.apng", "duration": 2500 },
+    "annoyed": { "file": "disappointed-24fps.apng", "duration": 3500 },
+    "double": { "files": ["joy-24fps.apng", "celebrate-24fps.apng"], "duration": 3500 }
+  },
+  "hitBoxes": {
+    "default": { "x": 40, "y": 30, "w": 176, "h": 225 },
+    "sleeping": { "x": 40, "y": 50, "w": 176, "h": 205 },
+    "wide": { "x": 8, "y": 8, "w": 240, "h": 248 }
+  },
+  "wideHitboxFiles": [
+    "celebrate-24fps.apng",
+    "error.svg",
+    "working-smash-notail-24fps.apng"
+  ]
+}

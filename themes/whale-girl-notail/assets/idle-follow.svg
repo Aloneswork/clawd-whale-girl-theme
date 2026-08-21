@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="iris-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#19396f"/>
+      <stop offset="1" stop-color="#4b9fbd"/>
+    </linearGradient>
+    <style>
+      @keyframes breathe { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-1.5px)} }
+      @keyframes blink { 0%,90%,94%,100%{transform:scaleY(1)} 92%{transform:scaleY(.08)} }
+      .breathe{transform-origin:128px 255px;animation:breathe 2.8s ease-in-out infinite}
+      #eyes-js{transform-origin:99px 120px}
+      .eye-breathe{animation:breathe 2.8s ease-in-out infinite}
+      .blink{transform-origin:99px 120px;animation:blink 4.6s ease-in-out infinite}
+    </style>
+  </defs>
+  <g id="shadow-js"/>
+  <g id="body-js">
+    <g class="breathe">
+      <image href="idle-0.png" x="0" y="0" width="256" height="256"/>
+      <ellipse cx="79.5" cy="120" rx="3.1" ry="5.8" fill="url(#iris-fill)"/>
+      <ellipse cx="118.5" cy="120" rx="3.1" ry="5.8" fill="url(#iris-fill)"/>
+    </g>
+  </g>
+  <g id="eyes-js">
+    <g class="eye-breathe">
+      <g class="blink">
+        <ellipse cx="79.5" cy="120" rx="1.8" ry="3.6" fill="#111d50"/>
+        <ellipse cx="118.5" cy="120" rx="1.8" ry="3.6" fill="#111d50"/>
+        <circle cx="78.8" cy="118.6" r=".7" fill="#fff" opacity=".9"/>
+        <circle cx="117.8" cy="118.6" r=".7" fill="#fff" opacity=".9"/>
+      </g>
+    </g>
+  </g>
+</svg>

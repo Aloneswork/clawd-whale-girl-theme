@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs><style>.s1{opacity:1}
+.s0{opacity:0;animation:flash 333.3333333333333ms step-end 1;animation-delay:0.0ms}
+@keyframes flash {0%{opacity:1}100%{opacity:0}}</style></defs>
+  <image class="s1" href="wake-1.png" x="0" y="0" width="256" height="256"/>
+    <image class="s0" href="wake-0.png" x="0" y="0" width="256" height="256"/>
+</svg>
